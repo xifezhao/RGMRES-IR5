@@ -1,0 +1,20 @@
+{
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python_version": "3.13.18",
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.16.3",
+  "torch_version": "2.14.1+cu130",
+  "cuda_available": true,
+  "cuda_version": "13.0",
+  "cudnn_version": 92400,
+  "tf32_verification": {
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "float32_matmul_precision": "highest"
+  },
+  "gpu_name": "Tesla T4",
+  "gpu_total_memory_gb": 14.56,
+  "gpu_compute_capability": "7.5",
+  "gpu_multi_processor_count": 40,
+  "nvidia_smi": "Tesla T4, 580.82.07, 15360 MiB"
+}

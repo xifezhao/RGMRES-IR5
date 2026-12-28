@@ -1,0 +1,211 @@
+{
+  "mrec_sweep": [
+    {
+      "m_rec": 0,
+      "status": "Conv",
+      "outer_iters": 16,
+      "total_inner_iters": 480,
+      "t_total_s": 0.8752994530000251,
+      "t_fact_and_res_s": 0.3962883999997757,
+      "t_matvec_s": 0.17954921500131604,
+      "t_orth_and_rec_s": 0.16095267199989394,
+      "orth_loss_mgs2_guarded": 0.0,
+      "max_kappa_Rr_guarded": 1.0,
+      "guard_triggered": 0,
+      "orth_loss_mgs1_unguarded": 0.0,
+      "status_mgs1_unguarded": "Conv"
+    },
+    {
+      "m_rec": 5,
+      "status": "Conv",
+      "outer_iters": 18,
+      "total_inner_iters": 257,
+      "t_total_s": 0.8419944190000024,
+      "t_fact_and_res_s": 0.39741549299992585,
+      "t_matvec_s": 0.11305519799930153,
+      "t_orth_and_rec_s": 0.20482945899880178,
+      "orth_loss_mgs2_guarded": 3.404321318540864e-07,
+      "max_kappa_Rr_guarded": 4.009798936667661,
+      "guard_triggered": 0,
+      "orth_loss_mgs1_unguarded": 129.26060815238574,
+      "status_mgs1_unguarded": "NC"
+    },
+    {
+      "m_rec": 10,
+      "status": "Conv",
+      "outer_iters": 17,
+      "total_inner_iters": 69,
+      "t_total_s": 0.5392249020001145,
+      "t_fact_and_res_s": 0.3999466320005922,
+      "t_matvec_s": 0.043829517999256495,
+      "t_orth_and_rec_s": 0.04203520200167077,
+      "orth_loss_mgs2_guarded": 1.3248166573247956e-07,
+      "max_kappa_Rr_guarded": 41.668894891643525,
+      "guard_triggered": 0,
+      "orth_loss_mgs1_unguarded": 149.2253117720722,
+      "status_mgs1_unguarded": "NC"
+    },
+    {
+      "m_rec": 15,
+      "status": "Conv",
+      "outer_iters": 17,
+      "total_inner_iters": 69,
+      "t_total_s": 0.5372011710001061,
+      "t_fact_and_res_s": 0.3994008109993956,
+      "t_matvec_s": 0.041852199999766526,
+      "t_orth_and_rec_s": 0.04235258000016984,
+      "orth_loss_mgs2_guarded": 1.3248166573247956e-07,
+      "max_kappa_Rr_guarded": 41.66889489164997,
+      "guard_triggered": 1,
+      "orth_loss_mgs1_unguarded": 151.6823342941921,
+      "status_mgs1_unguarded": "NC"
+    },
+    {
+      "m_rec": 20,
+      "status": "Conv",
+      "outer_iters": 17,
+      "total_inner_iters": 69,
+      "t_total_s": 0.5312963680000848,
+      "t_fact_and_res_s": 0.3990009979995648,
+      "t_matvec_s": 0.040003639000360636,
+      "t_orth_and_rec_s": 0.041157396001153757,
+      "orth_loss_mgs2_guarded": 1.3248166573247956e-07,
+      "max_kappa_Rr_guarded": 41.66889489164997,
+      "guard_triggered": 1,
+      "orth_loss_mgs1_unguarded": 130.1886464945779,
+      "status_mgs1_unguarded": "NC"
+    },
+    {
+      "m_rec": 30,
+      "status": "Conv",
+      "outer_iters": 17,
+      "total_inner_iters": 69,
+      "t_total_s": 0.5323820829999022,
+      "t_fact_and_res_s": 0.3985631499997453,
+      "t_matvec_s": 0.039077959001360796,
+      "t_orth_and_rec_s": 0.04323192000015297,
+      "orth_loss_mgs2_guarded": 1.3248166573247956e-07,
+      "max_kappa_Rr_guarded": 41.66889489164997,
+      "guard_triggered": 1,
+      "orth_loss_mgs1_unguarded": 10.558700443877102,
+      "status_mgs1_unguarded": "NC"
+    },
+    {
+      "m_rec": 40,
+      "status": "Conv",
+      "outer_iters": 17,
+      "total_inner_iters": 69,
+      "t_total_s": 0.5357868740002232,
+      "t_fact_and_res_s": 0.39821371200014255,
+      "t_matvec_s": 0.03828919399825281,
+      "t_orth_and_rec_s": 0.045440528000881386,
+      "orth_loss_mgs2_guarded": 1.3248166573247956e-07,
+      "max_kappa_Rr_guarded": 41.66889489164997,
+      "guard_triggered": 1,
+      "orth_loss_mgs1_unguarded": 0.9999999999862988,
+      "status_mgs1_unguarded": "NC"
+    }
+  ],
+  "equil_ablation": [
+    {
+      "matrix": "west2021",
+      "n": 2021,
+      "unscaled": {
+        "status": "Ovf.",
+        "outer_iters": 0,
+        "total_inner_iters": 0,
+        "final_eta": Infinity,
+        "final_fwd_err": null
+      },
+      "equilibrated": {
+        "status": "Conv",
+        "outer_iters": 6,
+        "total_inner_iters": 18,
+        "final_eta": 3.165430563267769e-33,
+        "final_fwd_err": 0.0
+      },
+      "equil_shift": {
+        "status": "Conv",
+        "outer_iters": 6,
+        "total_inner_iters": 27,
+        "final_eta": 3.165430563267769e-33,
+        "final_fwd_err": 0.0
+      }
+    },
+    {
+      "matrix": "circuit_2",
+      "n": 4510,
+      "unscaled": {
+        "status": "Conv",
+        "outer_iters": 4,
+        "total_inner_iters": 8,
+        "final_eta": 8.3020943375931e-33,
+        "final_fwd_err": 0.0
+      },
+      "equilibrated": {
+        "status": "Conv",
+        "outer_iters": 4,
+        "total_inner_iters": 8,
+        "final_eta": 8.3020943375931e-33,
+        "final_fwd_err": 0.0
+      },
+      "equil_shift": {
+        "status": "Conv",
+        "outer_iters": 4,
+        "total_inner_iters": 8,
+        "final_eta": 8.3020943375931e-33,
+        "final_fwd_err": 0.0
+      }
+    },
+    {
+      "matrix": "rajat19",
+      "n": 1157,
+      "unscaled": {
+        "status": "Sing.",
+        "outer_iters": 0,
+        "total_inner_iters": 0,
+        "final_eta": Infinity,
+        "final_fwd_err": null
+      },
+      "equilibrated": {
+        "status": "Sing.",
+        "outer_iters": 0,
+        "total_inner_iters": 0,
+        "final_eta": Infinity,
+        "final_fwd_err": null
+      },
+      "equil_shift": {
+        "status": "Sing.",
+        "outer_iters": 0,
+        "total_inner_iters": 0,
+        "final_eta": Infinity,
+        "final_fwd_err": null
+      }
+    },
+    {
+      "matrix": "fidapm37",
+      "n": 9152,
+      "unscaled": {
+        "status": "Ovf.",
+        "outer_iters": 0,
+        "total_inner_iters": 0,
+        "final_eta": Infinity,
+        "final_fwd_err": null
+      },
+      "equilibrated": {
+        "status": "Ovf.",
+        "outer_iters": 0,
+        "total_inner_iters": 0,
+        "final_eta": Infinity,
+        "final_fwd_err": null
+      },
+      "equil_shift": {
+        "status": "Sing.",
+        "outer_iters": 0,
+        "total_inner_iters": 0,
+        "final_eta": Infinity,
+        "final_fwd_err": null
+      }
+    }
+  ]
+}

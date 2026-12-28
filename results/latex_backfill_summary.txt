@@ -1,0 +1,49 @@
+=== ENV METADATA ===
+{
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python_version": "3.13.18",
+  "numpy_version": "2.4.6",
+  "scipy_version": "1.16.3",
+  "torch_version": "2.14.1+cu130",
+  "cuda_available": true,
+  "cuda_version": "13.0",
+  "cudnn_version": 92400,
+  "tf32_verification": {
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": false,
+    "float32_matmul_precision": "highest"
+  },
+  "gpu_name": "Tesla T4",
+  "gpu_total_memory_gb": 14.56,
+  "gpu_compute_capability": "7.5",
+  "gpu_multi_processor_count": 40,
+  "nvidia_smi": "Tesla T4, 580.82.07, 15360 MiB"
+}
+
+=== TABLE 2 (tab:synthetic_cond, n=1024 outlier) ===
+$10^{2}$ & 1.04 & $8.5 \times 10^{1}$ & 5 / 22 & 5 / 22 & $6.2 \times 10^{-15}$ & 0 \\
+$10^{4}$ & 1.27 & $8.4 \times 10^{5}$ & 7 / 129 & 6 / 38 & $4.3 \times 10^{-13}$ & $2.0 \times 10^{-19}$ \\
+$10^{6}$ & 0.01 & $8.4 \times 10^{7}$ & 16 / 480 & 17 / 69 & $2.3 \times 10^{-9}$ & $1.0 \times 10^{-16}$ \\
+$10^{8}$ & 0.00 & $3.0 \times 10^{9}$ & NC & NC & NC & NC \\
+$10^{10}$ & 0.00 & $3.0 \times 10^{11}$ & NC & NC & NC & NC \\
+$10^{12}$ & 0.00 & $3.0 \times 10^{13}$ & NC & NC & NC & NC \\
+
+=== TABLE 3 (tab:suitesparse) ===
+\texttt{orsirr\_1} & 1030 & 6858 & $10.0 \times 10^{4}$ & $4.3 \times 10^{0}$ & 5 / 27 & 5 / 26 & $4.7 \times 10^{-33}$ & 0 & 0.09$\times$ & 0.95$\times$ \\
+\texttt{sherman3} & 5005 & 20033 & $6.9 \times 10^{16}$ & $4.4 \times 10^{11}$ & Sing. & Sing. & -- & -- & -- & -- \\
+\texttt{cavity16} & 4562 & 138187 & $1.4 \times 10^{7}$ & $3.1 \times 10^{3}$ & 4 / 14 & 5 / 17 & $1.2 \times 10^{-32}$ & 0 & 0.22$\times$ & 0.99$\times$ \\
+\texttt{west2021} & 2021 & 7353 & $2.8 \times 10^{12}$ & $9.8 \times 10^{4}$ & 6 / 31 & 6 / 27 & $2.1 \times 10^{-33}$ & 0 & 0.05$\times$ & 0.99$\times$ \\
+\texttt{fidapm37} & 9152 & 765944 & $3.0 \times 10^{10}$ & $2.5 \times 10^{2}$ & Sing. & Sing. & -- & -- & -- & -- \\
+\texttt{circuit\_2} & 4510 & 21199 & $2.7 \times 10^{4}$ & $1.7 \times 10^{1}$ & 4 / 8 & 4 / 8 & $4.2 \times 10^{-33}$ & 0 & 0.24$\times$ & 0.99$\times$ \\
+\texttt{memplus} & 17758 & 126150 & $2.7 \times 10^{5}$ & $2.4 \times 10^{0}$ & 17 / 182 & 17 / 189 & $1.2 \times 10^{-17}$ & $1.3 \times 10^{-15}$ & 1.68$\times$ & 0.98$\times$ \\
+\texttt{rajat19} & 1157 & 5399 & $8.8 \times 10^{10}$ & $1.6 \times 10^{2}$ & Sing. & Sing. & -- & -- & -- & -- \\
+\texttt{sherman5} & 3312 & 20793 & $4.6 \times 10^{5}$ & $7.6 \times 10^{1}$ & 4 / 12 & 4 / 10 & $1.6 \times 10^{-33}$ & 0 & 0.14$\times$ & 1.00$\times$ \\
+\texttt{sherman4} & 1104 & 3786 & $3.1 \times 10^{3}$ & $7.4 \times 10^{-1}$ & 4 / 15 & 4 / 13 & $4.3 \times 10^{-33}$ & 0 & 0.05$\times$ & 0.99$\times$ \\
+\texttt{raefsky1} & 3242 & 294276 & $3.2 \times 10^{4}$ & $1.0 \times 10^{0}$ & 5 / 19 & 5 / 18 & $9.2 \times 10^{-33}$ & 0 & 0.14$\times$ & 0.99$\times$ \\
+\texttt{raefsky3} & 21200 & 1488768 & $4.2 \times 10^{11}$ & $4.9 \times 10^{6}$ & 5 / 19 & 5 / 20 & $1.5 \times 10^{-32}$ & 0 & 2.66$\times$ & 1.00$\times$ \\
+
+=== TABLE 4 (tab:equil_ablation) ===
+\texttt{west2021} & Ovf. & -- & Conv & 6 / 18 & Conv & 6 / 27 \\
+\texttt{circuit\_2} & Conv & 4 / 8 & Conv & 4 / 8 & Conv & 4 / 8 \\
+\texttt{rajat19} & Sing. & -- & Sing. & -- & Sing. & -- \\
+\texttt{fidapm37} & Ovf. & -- & Ovf. & -- & Sing. & -- \\

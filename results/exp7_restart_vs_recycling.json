@@ -1,0 +1,164 @@
+[
+  {
+    "benchmark": "randsvd_outlier_1024",
+    "n": 1024,
+    "runs": [
+      {
+        "method": "GMRES-IR5 (m=60)",
+        "m": 60,
+        "m_rec": 0,
+        "status": "Conv",
+        "outer_iters": 16,
+        "total_inner_iters": 480,
+        "t_inner_s": 0.4059654030015736,
+        "t_e2e_s": 0.9616434031838271,
+        "workspace_kb": 244.0,
+        "final_fwd_err": 1.0407618941404075e-16
+      },
+      {
+        "method": "GMRES-IR5 (m=100)",
+        "m": 100,
+        "m_rec": 0,
+        "status": "Conv",
+        "outer_iters": 16,
+        "total_inner_iters": 480,
+        "t_inner_s": 0.3912806770035786,
+        "t_e2e_s": 0.9685201121682021,
+        "workspace_kb": 404.0,
+        "final_fwd_err": 1.0407618941404075e-16
+      },
+      {
+        "method": "GMRES-IR5 (m=150)",
+        "m": 150,
+        "m_rec": 0,
+        "status": "Conv",
+        "outer_iters": 16,
+        "total_inner_iters": 480,
+        "t_inner_s": 0.38286045799623025,
+        "t_e2e_s": 0.9579447947853896,
+        "workspace_kb": 604.0,
+        "final_fwd_err": 1.0407618941404075e-16
+      },
+      {
+        "method": "RGMRES-IR5 (m=60, m_rec=15)",
+        "m": 60,
+        "m_rec": 15,
+        "status": "Conv",
+        "outer_iters": 17,
+        "total_inner_iters": 69,
+        "t_inner_s": 0.08120536199999151,
+        "t_e2e_s": 0.5659852000588271,
+        "workspace_kb": 304.0,
+        "final_fwd_err": 1.0407618941404075e-16
+      }
+    ]
+  },
+  {
+    "benchmark": "bem_2d_1024",
+    "n": 1024,
+    "runs": [
+      {
+        "method": "GMRES-IR5 (m=60)",
+        "m": 60,
+        "m_rec": 0,
+        "status": "Conv",
+        "outer_iters": 7,
+        "total_inner_iters": 103,
+        "t_inner_s": 0.08403139200208898,
+        "t_e2e_s": 0.4609337373024791,
+        "workspace_kb": 244.0,
+        "final_fwd_err": 0.0
+      },
+      {
+        "method": "GMRES-IR5 (m=100)",
+        "m": 100,
+        "m_rec": 0,
+        "status": "Conv",
+        "outer_iters": 7,
+        "total_inner_iters": 103,
+        "t_inner_s": 0.10470499300049596,
+        "t_e2e_s": 0.4954874711281627,
+        "workspace_kb": 404.0,
+        "final_fwd_err": 0.0
+      },
+      {
+        "method": "GMRES-IR5 (m=150)",
+        "m": 150,
+        "m_rec": 0,
+        "status": "Conv",
+        "outer_iters": 7,
+        "total_inner_iters": 103,
+        "t_inner_s": 0.09533532799923705,
+        "t_e2e_s": 0.4842523637062877,
+        "workspace_kb": 604.0,
+        "final_fwd_err": 0.0
+      },
+      {
+        "method": "RGMRES-IR5 (m=60, m_rec=15)",
+        "m": 60,
+        "m_rec": 15,
+        "status": "Conv",
+        "outer_iters": 7,
+        "total_inner_iters": 95,
+        "t_inner_s": 0.17112660699990556,
+        "t_e2e_s": 0.5670826707131237,
+        "workspace_kb": 304.0,
+        "final_fwd_err": 0.0
+      }
+    ]
+  },
+  {
+    "benchmark": "fredholm_ns_1024",
+    "n": 1024,
+    "runs": [
+      {
+        "method": "GMRES-IR5 (m=60)",
+        "m": 60,
+        "m_rec": 0,
+        "status": "NC",
+        "outer_iters": 20,
+        "total_inner_iters": 6000,
+        "t_inner_s": 4.990848214007201,
+        "t_e2e_s": 7.378900081999973,
+        "workspace_kb": 244.0,
+        "final_fwd_err": 1.4485116264267768
+      },
+      {
+        "method": "GMRES-IR5 (m=100)",
+        "m": 100,
+        "m_rec": 0,
+        "status": "NC",
+        "outer_iters": 20,
+        "total_inner_iters": 10000,
+        "t_inner_s": 8.569108723991121,
+        "t_e2e_s": 12.674480009000035,
+        "workspace_kb": 404.0,
+        "final_fwd_err": 1.1443575811238758
+      },
+      {
+        "method": "GMRES-IR5 (m=150)",
+        "m": 150,
+        "m_rec": 0,
+        "status": "NC",
+        "outer_iters": 20,
+        "total_inner_iters": 15000,
+        "t_inner_s": 12.020167006000975,
+        "t_e2e_s": 18.002264322999963,
+        "workspace_kb": 604.0,
+        "final_fwd_err": 1.0841992318019407
+      },
+      {
+        "method": "RGMRES-IR5 (m=60, m_rec=15)",
+        "m": 60,
+        "m_rec": 15,
+        "status": "NC",
+        "outer_iters": 20,
+        "total_inner_iters": 5802,
+        "t_inner_s": 8.607668528999739,
+        "t_e2e_s": 11.594507561,
+        "workspace_kb": 304.0,
+        "final_fwd_err": 1.3194944789477303
+      }
+    ]
+  }
+]
